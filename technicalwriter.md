@@ -15,3 +15,14 @@
 7.	Publish 
 8.	Collect customers feedback and maintain the documentation 
 
+# Technical Writers in Software Development World 
+
+For the **customers**
+* Helping users to effectively setup and use software 
+* Assisting the users in solving a problem themselves 
+* Making customers happy when using the software thus increasing the usage of the software and the perceived quality of software products 
+
+For the **software development team** 
+* Saving time and energy of the development team 
+* Established common rules and best practices for addressing the user (what and how to write , which user interface to use, which style to use, etc. )
+
