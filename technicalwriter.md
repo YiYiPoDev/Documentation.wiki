@@ -26,3 +26,11 @@ For the **software development team**
 * Saving time and energy of the development team 
 * Established common rules and best practices for addressing the user (what and how to write , which user interface to use, which style to use, etc. )
 
+# Technical Writing Deliverables in Software Development World 
+Technical writer's deliverable can take the form of : 
+* A user guide 
+* API documentation 
+* A helpful instruction, displayed on the screen of the software 
+* An instructional video or image, voice instruction or other type of multimedia-anything that assist the user into finding his or her way through the software 
+* Metatdata, provided to a machine for search and retrieval of the information 
+
