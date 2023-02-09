@@ -19,4 +19,3 @@
 10.Use Nouns for Class Name & Use Pascal Cas 
 11.Capitalize constant values (SNAKE UPPER CASE)
 12.Avoid one letter variable names 
-. 
