@@ -42,4 +42,4 @@
 20. Try to avoid constructing vast methods
 21. Do not write a few instructions in one line.
 22. Do not use obsolete technology
-23. 
+
