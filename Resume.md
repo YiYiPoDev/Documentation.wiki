@@ -1,7 +1,17 @@
+**Yi Yi Po **
+**#07-84, Blk-5, Boon Keng Road**
+**Singapore 330005 **
+**Mobile: (65) 90232927 **
+**Email: [yiyipo.dev@gmail.com](mailto:yiyipo.dev@gmail.com)**
+
 ## Objective: 
 I have over 10 years’ experience in software development life cycle using Microsoft technologies. Seeking a challenging position where I can utilize my technical expertise and problem-solving abilities to contribute to the success of a dynamic software development team.
 
 ## Education: 
+Bachelor of Computer Science (Honours) 
+University of Computer Studies, Mandalay, Myanmar 
+Graduated: January 2011
+
 
 ## Certifications 
 
@@ -15,3 +25,22 @@ I have over 10 years’ experience in software development life cycle using Micr
 * SQL Server Reporting Services 
 * Version control using Git, SVN 
 * Experience in development on window application, web application, RESTful services, WCF services, SOAP services
+
+## Experience: 
+Software Engineer 
+Prima Computer Systems, Singapore 
+July 2015 – present 
+
+Senior Software Developer 
+Titan Source Co.,Ltd , Yangon, Myanmar 
+June 2014 – April 2015 
+
+Software Developer 
+January 2013 – February 2014 
+Myanmar Marketing Research and Development, Yangon, Myanmar 
+
+Software Developer 
+February 2012 – December 2012 
+Future Technologies Co.,Ltd, Yangon, Myanmar 
+
+
