@@ -8,8 +8,8 @@
 I have over 10 years’ experience in software development life cycle using Microsoft technologies. Seeking a challenging position where I can utilize my technical expertise and problem-solving abilities to contribute to the success of a dynamic software development team.
 
 ## Education: 
-Bachelor of Computer Science (Honours) 
-University of Computer Studies, Mandalay, Myanmar 
+Bachelor of Computer Science (Honours) <br/>
+University of Computer Studies, Mandalay, Myanmar <br/>
 Graduated: January 2011
 
 
