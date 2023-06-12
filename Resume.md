@@ -1,8 +1,8 @@
-**Yi Yi Po **
-**#07-84, Blk-5, Boon Keng Road**
-**Singapore 330005 **
-**Mobile: (65) 90232927 **
-**Email: [yiyipo.dev@gmail.com](mailto:yiyipo.dev@gmail.com)**
+**Yi Yi Po ** <br/>
+**#07-84, Blk-5, Boon Keng Road** <br/>
+**Singapore 330005 ** <br/>
+**Mobile: (65) 90232927 ** <br/>
+**Email: [yiyipo.dev@gmail.com](mailto:yiyipo.dev@gmail.com)**<br/>
 
 ## Objective: 
 I have over 10 years’ experience in software development life cycle using Microsoft technologies. Seeking a challenging position where I can utilize my technical expertise and problem-solving abilities to contribute to the success of a dynamic software development team.
